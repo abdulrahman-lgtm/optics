@@ -1,0 +1,6 @@
+{
+  "name": "نظام مبيعات عوينات النهرين",
+  "description": "نظام متكامل لإدارة المبيعات اليومية والمواد والأسعار والديون والتسديدات لمحل عوينات النهرين",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
